@@ -1,0 +1,47 @@
+{
+  "name": "project-tracker",
+  "version": "1.0.0",
+  "description": "A folder-based project tracking system with CLI tools for managing tasks, generating reports, and tracking project progress",
+  "main": "scripts/create-task.js",
+  "scripts": {
+    "start": "node scripts/show-commands.js",
+    "create": "node scripts/create-task.js",
+    "move": "node scripts/move-task.js",
+    "assign": "node scripts/assign-task.js",
+    "comment": "node scripts/add-comment.js",
+    "search": "node scripts/search-tasks.js",
+    "bulk-update": "node scripts/bulk-update.js",
+    "dashboard": "node scripts/generate-dashboard.js",
+    "report": "node scripts/generate-report.js",
+    "standup": "node scripts/daily-standup.js",
+    "archive": "node scripts/archive-tasks.js",
+    "validate": "node scripts/validate-tasks.js",
+    "setup-hooks": "bash scripts/setup-git-hooks.sh",
+    "my-tasks": "node queries/my-tasks.js",
+    "serve": "node web/server.js"
+  },
+  "keywords": [
+    "project-management",
+    "task-tracking",
+    "cli",
+    "productivity",
+    "workflow"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "js-yaml": "^4.1.0",
+    "inquirer": "^9.2.12",
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "moment": "^2.29.4"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
+
